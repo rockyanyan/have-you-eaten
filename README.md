@@ -1,8 +1,10 @@
-# 今天吃什么 🍳
+# 吃了么 🍳
+
+> **Have you eaten?** —— 别问「今天吃什么」了，先看看冰箱里有什么。
 
 一个**简单易上手**的做菜 App：打开它 → 勾一下冰箱里现有的食材 → 它马上告诉你现在就能做哪些菜，并手把手教你怎么做。
 
-> Android 安装包：[`jintian-chi-shenme-v1.0.apk`](https://github.com/rockyanyan/jintian-chi-shenme/releases/download/v1.0/jintian-chi-shenme-v1.0.apk)（约 62KB，离线可用）
+> Android 安装包：[`have-you-eaten-v1.0.apk`](https://github.com/rockyanyan/have-you-eaten/releases/download/v1.0/have-you-eaten-v1.0.apk)（约 62KB，离线可用）
 
 ## 📸 界面预览
 
@@ -29,9 +31,11 @@
 
 ## 📱 安装
 
-**直接下载**：[`jintian-chi-shenme-v1.0.apk`](https://github.com/rockyanyan/jintian-chi-shenme/releases/download/v1.0/jintian-chi-shenme-v1.0.apk) （在 [Releases](https://github.com/rockyanyan/jintian-chi-shenme/releases) 页也能找到）
+**直接下载**：[`have-you-eaten-v1.0.apk`](https://github.com/rockyanyan/have-you-eaten/releases/download/v1.0/have-you-eaten-v1.0.apk) （在 [Releases](https://github.com/rockyanyan/have-you-eaten/releases) 页也能找到）
 
-安装包见 [Releases](https://github.com/rockyanyan/jintian-chi-shenme/releases)，安装时需允许未知来源应用。支持 Android 5.0+。
+安装包见 [Releases](https://github.com/rockyanyan/have-you-eaten/releases)，安装时需允许未知来源应用。支持 Android 5.0+。
+
+> 旧链接 `jintian-chi-shenme` 会自动跳转到本仓库，历史 Star 与 Issue 均已保留。
 
 ## 🛠 技术方案
 
